@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>المنشورات</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-page="posts">
+  <nav><a href="posts.html">المنشورات</a><a href="add-post.html">إضافة منشور جديد</a></nav>
+  <main>
+    <p id="status" role="status">جاري التحميل...</p>
+    <a class="btn" href="add-post.html">إضافة منشور جديد</a>
+    <section id="slider" hidden>
+      <h2>الأكثر تفاعلاً</h2>
+      <div id="slides"></div>
+      <button id="prev">السابق</button>
+      <button id="next">التالي</button>
+      <div id="dots"></div>
+    </section>
+    <input id="search" type="search" placeholder="ابحث بالعنوان أو اسم الكاتب">
+    <div id="tags"></div>
+    <div id="cards" class="grid"></div>
+  </main>
+  <script src="js/api.js"></script>
+  <script src="js/posts.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تفاصيل المنشور</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body data-page="post">
+  <nav><a href="posts.html">المنشورات</a><a href="add-post.html">إضافة منشور جديد</a></nav>
+  <main>
+    <p id="status" role="status">جاري التحميل...</p>
+    <article id="post" hidden>
+      <h1 id="title" dir="auto"></h1>
+      <p>الكاتب: <span id="author"></span></p>
+      <p id="body" dir="auto"></p>
+      <div id="postTags"></div>
+      <button id="like" aria-pressed="false">إعجاب <span id="likes"></span></button>
+      <a class="btn" id="editLink">تعديل المنشور</a>
+      <button id="deleteBtn" class="danger">حذف المنشور</button>
+      <h2>التعليقات (<span id="count">0</span>)</h2>
+      <ul id="comments"></ul>
+      <form id="commentForm">
+        <input id="commentText" placeholder="اكتب تعليقاً" required>
+        <button>إضافة تعليق</button>
+      </form>
+    </article>
+    <div id="modal" class="overlay" hidden>
+      <div class="box" role="dialog" aria-modal="true">
+        <p>هل أنت متأكد من حذف هذا المنشور؟</p>
+        <button id="confirmDelete" class="danger">نعم، احذف</button>
+        <button id="cancelDelete">إلغاء</button>
+      </div>
+    </div>
+  </main>
+  <script src="js/api.js"></script>
+  <script src="js/post.js"></script>
+</body>
+
+</html>

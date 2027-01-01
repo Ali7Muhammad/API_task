@@ -1,0 +1,169 @@
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    margin: 0;
+    font-family: Tahoma, Arial, sans-serif;
+    background: #f3f6f8;
+    color: #17232b;
+    line-height: 1.6;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    padding: 14px 20px;
+    background: #134e5e;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 16px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 14px;
+}
+
+.card,
+#post,
+.box,
+#slider {
+    background: #fff;
+    border: 1px solid #d5dee3;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+#slider {
+    margin: 14px 0;
+}
+
+#slides {
+    min-height: 300px;
+}
+
+button,
+.btn {
+    display: inline-block;
+    font: inherit;
+    margin: 3px;
+    padding: 6px 14px;
+    border: 1px solid #134e5e;
+    border-radius: 6px;
+    background: #fff;
+    color: #134e5e;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+button.active {
+    background: #134e5e;
+    color: #fff;
+}
+
+button:disabled {
+    opacity: .5;
+    cursor: wait;
+}
+
+.danger {
+    border-color: #b3261e;
+    color: #b3261e;
+}
+
+.liked {
+    background: #d6336c;
+    border-color: #d6336c;
+    color: #fff;
+}
+
+.dot {
+    width: 14px;
+    height: 14px;
+    padding: 0;
+    border-radius: 50%;
+}
+
+#dots {
+    text-align: center;
+}
+
+.tag {
+    display: inline-block;
+    margin: 2px;
+    padding: 0 8px;
+    background: #e2eef1;
+    border-radius: 10px;
+}
+
+.author {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+img {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+}
+
+input,
+textarea,
+select {
+    display: block;
+    width: 100%;
+    font: inherit;
+    padding: 8px;
+    margin: 4px 0 10px;
+}
+
+.two {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+aside {
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+    align-self: start;
+    white-space: normal;
+}
+
+#pBody {
+    white-space: pre-wrap;
+}
+
+.overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .55);
+    display: grid;
+    place-items: center;
+}
+
+.box {
+    max-width: 90%;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    .two {
+        grid-template-columns: 1fr;
+    }
+}
